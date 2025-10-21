@@ -23,8 +23,7 @@
 - **NativeAdService**  
     - `GoogleMobileAds SDK`에서 네이티브 광고를 호출합니다.  
     - `ObservableObject` 프로토콜을 준수하고 `SDK`로부터 응답받은 `NativeAd`를 퍼블리싱합니다.  
-    - `requestInterval`의 단위는 초(`second`)이며,  
-      이전 요청으로부터 `requestInterval` 내에 있는 요청은 무시합니다.
+    - `requestInterval`의 단위는 '초'이며, 이전 요청으로부터 `requestInterval` 내에 있는 refresh 요청은 무시합니다.
 
 - **NativeAdViewFactory**  
     - `NativeAdService`로부터 `NativeAd`를 주입받습니다.  
