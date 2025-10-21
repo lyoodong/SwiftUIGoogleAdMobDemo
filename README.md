@@ -2,6 +2,7 @@
 
 <img src="https://github.com/user-attachments/assets/0f5262ed-44f3-45db-b8fc-6bc9d7b1f338" width="30%" align="left" />
 <img src="https://github.com/user-attachments/assets/31b61547-7550-48c9-bd80-b888338350cc" width="30%" align="left" />
+<img src="https://github.com/user-attachments/assets/1676ed3f-8cd0-43a6-92db-683b304d4dae" width="30%" align="left" />
 
 <br clear="all">
 
@@ -30,15 +31,15 @@
     - 주입받은 데이터를 `NativeAdType`에 맞게 렌더링합니다.
 
 - **NativeAdBannerView**  
-    - 소형 배너 UI 구현체입니다.
+    - 소형 배너 `UI` 구현체입니다.
 
 - **NativeAdLargeBannerView**  
-    - 대형 배너 UI 구현체입니다.
+    - 대형 배너 `UI` 구현체입니다.
 
 ---
 
 ### More
-- 본 작업을 통해 [독기(1.2) 앱](https://apps.apple.com/kr/app/%EB%8F%85%EA%B8%B0-%EC%88%98%EB%8A%A5-%EA%B5%AD%EC%96%B4-%EB%8F%85%EC%84%9C-%EB%B9%84%EB%AC%B8%ED%95%99-%EA%B8%B0%EC%B6%9C%EB%AC%B8%EC%A0%9C/id6753966506)에 네이티브 광고 기능을 통합했습니다.
+- 본 작업을 실전에 적용해 [독기(1.2) 앱](https://apps.apple.com/kr/app/%EB%8F%85%EA%B8%B0-%EC%88%98%EB%8A%A5-%EA%B5%AD%EC%96%B4-%EB%8F%85%EC%84%9C-%EB%B9%84%EB%AC%B8%ED%95%99-%EA%B8%B0%EC%B6%9C%EB%AC%B8%EC%A0%9C/id6753966506)에 네이티브 광고 기능을 추가했습니다.
 - 기존 UX/UI와의 조화를 통해 사용자 경험의 일관성을 유지했습니다.
 
 ---
